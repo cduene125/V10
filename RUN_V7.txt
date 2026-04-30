@@ -1,0 +1,5 @@
+Run this version with:
+
+streamlit run dashboard_v7.py
+
+Do not run dashboard.py if you want V7 features.
